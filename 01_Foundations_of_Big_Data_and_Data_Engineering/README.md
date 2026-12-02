@@ -15,8 +15,11 @@
 **Module 01 of the Data Engineering learning path.**
 
 Why can't a spreadsheet or a database handle a company's data? 
+
 How do Hadoop, Spark and PySpark solve it? 
+
 And what does a data engineer actually do? 
+
 This module answers those questions through **real business scenarios, architecture diagrams, runnable examples and interview practice**, following one story:
 
 > **Excel → MySQL → Hadoop → Spark → PySpark → the lakehouse.**
